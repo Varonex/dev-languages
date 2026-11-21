@@ -117,6 +117,5 @@ extra:
 
 # Navigation aisée.
 nav:
-    - "Dev Languages": index.md
     - Languages:
         - GDScript: notes/gdscript/language.md
