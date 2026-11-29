@@ -41,10 +41,9 @@ func range(n: int) -> Array
 func range(b: int, n: int, s: int = 1) -> Array
 ```
 
-Calls with a single parameter will result in an array containing values within `[0, n[`. Note that n is EXCLUDED!
+Calls with a single parameter will result in an array containing values within `[0, n[`. Note that n is **EXCLUDED**.
 
-Calls with 2/3 params will generate an array containing values within `[b, n[`, with a step of `s`.
-Examples:
+Calls with 2/3 params will generate an array containing values within `[b, n[`, with a step of `s`:
 
 ```gd
 range(5) # [0, 1, 2, 3, 4]
@@ -55,12 +54,14 @@ range(10, 2, -2) # [10, 8, 6, 4]
 ```
 
 Since `range` returns an array of int, you can obviously loop through this array, as described above:
+
 ```gd
 for i: int in range(5):
 	print(i) # 0, 1, 2, 3, 4
 ```
 
-*__Sidenote__:* A for loop defined on a single int will be interpreted as followed:
+!!! tip "Range shorthand"
+	A for loop defined on a single int will be interpreted as followed:
 
 ```gd
 for i: int in 3:
@@ -160,11 +161,12 @@ for value: int in dict.values():
 	print(value) # 1, 2, 3
 ```
 
-Where `dict.values()` is an array of ordered (by insertion\*) values: `[1, 2, 3]`
+Where `dict.values()` is an array of ordered (by insertion\*) values: `[1, 2, 3]`.
 
 ## Strings
 
 Cycling through individual characters is made like this:
+
 ```gd
 for i in "Hello":
 	print(i) # H, e, l, l, o

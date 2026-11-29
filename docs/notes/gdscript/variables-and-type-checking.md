@@ -35,3 +35,25 @@ A variable is always accessible throughout its original scope. You can define va
 const MY_VAR: int = 2 //Defined as constant. It must be directly initialized
 ```
 `const` variables are static by default. See class post.
+
+## Type coercion
+
+Verifies is a variable is of the precised class, or any class that inherits from it:
+
+```gd
+var k: int = 2
+
+if k is int:
+	print("Int!") # always true
+```
+
+## Type casting
+
+If you want to cast from one type to another, use the keyword `as`:
+
+```gd
+var number: float = 2.5
+var res: int = number as int
+```
+
+If the cast is a success, it will return the propery value. If not, it will return null or the falsy value associated with the type.

@@ -1,6 +1,9 @@
 # Conditional Workflow
 
+## If/elif/else
+
 You have `if`, `elif`, and eventually `else`. This is an example workflow:
+
 ```gd
 var i: int = 3
 
@@ -24,6 +27,7 @@ else:
 ```
 
 The boolean operators are as follow:
+
 ```gd
 and, &&
 or, ||
@@ -34,7 +38,10 @@ not, !
 <, <=
 ```
 
+## Ternary operator
+
 The ternary comparison operator is written as follow:
+
 ```gd
 true if cond else false
 

@@ -117,8 +117,19 @@ extra:
 
 # Navigation aisée.
 nav:
+    - Assembly: notes/assembly/index.md
+    - Bash: notes/bash/index.md
     - GDScript:
         - "Variables & Type Checking": notes/gdscript/variables-and-type-checking.md
         - Functions: notes/gdscript/functions.md
+        - Properties: notes/gdscript/properties.md
+        - Enumerations: notes/gdscript/enumerations.md
         - "Conditional Workflow": notes/gdscript/conditional-workflow.md
+        - "While Loops": notes/gdscript/while-loops.md
         - "For Loops": notes/gdscript/for-loops.md
+        - "Match (aka switch)": notes/gdscript/match-aka-switch.md
+        - Arrays: notes/gdscript/arrays.md
+        - Dictionaries: notes/gdscript/dictionaries.md
+        - "Class definition": notes/gdscript/class-definition.md
+        - "Signals and Await": notes/gdscript/signals-and-await.md
+        - String: notes/gdscript/string.md
