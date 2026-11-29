@@ -117,5 +117,8 @@ extra:
 
 # Navigation aisée.
 nav:
-    - Languages:
-        - GDScript: notes/gdscript/language.md
+    - GDScript:
+        - "Variables & Type Checking": notes/gdscript/variables-and-type-checking.md
+        - Functions: notes/gdscript/functions.md
+        - "Conditional Workflow": notes/gdscript/conditional-workflow.md
+        - "For Loops": notes/gdscript/for-loops.md
