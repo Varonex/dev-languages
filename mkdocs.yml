@@ -119,6 +119,10 @@ extra:
 nav:
     - Assembly: notes/assembly/index.md
     - Bash: notes/bash/index.md
+    - C: notes/todo.md
+    - "C++": notes/todo.md
+    - "C#": notes/todo.md
+
     - GDScript:
         - "Variables & Type Checking": notes/gdscript/variables-and-type-checking.md
         - Functions: notes/gdscript/functions.md
@@ -133,3 +137,12 @@ nav:
         - "Class definition": notes/gdscript/class-definition.md
         - "Signals and Await": notes/gdscript/signals-and-await.md
         - String: notes/gdscript/string.md
+
+    - Go: notes/todo.md
+    - Java: notes/todo.md
+    - Lua: notes/todo.md
+    - PHP: notes/todo.md
+    - Python: notes/todo.md
+    - Rust: notes/todo.md
+    - Typescript: notes/todo.md
+    - SQL: notes/todo.md
