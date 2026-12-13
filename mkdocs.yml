@@ -126,7 +126,7 @@ nav:
         - Namespaces: notes/csharp/namespaces.md
         - Functions: notes/csharp/functions.md
         - Delegates: notes/csharp/delegates.md
-        - Enumerations: notes/gdscript/enumerations.md
+        - Enumerations: notes/csharp/enumerations.md
         - String: notes/csharp/string.md
         - "Conditional Workflow": notes/csharp/conditional-workflow.md
         - "While Loops": notes/csharp/while-loops.md
