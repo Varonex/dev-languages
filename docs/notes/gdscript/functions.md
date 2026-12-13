@@ -52,11 +52,20 @@ Last but not least, lambdas (aka anonymous functions) exist, they're one line on
 func(x): return 3*x
 ```
 
+## Default values
+
+Functions can hold params with default values. As in most languages, it goes from right to left.
+
+```gd
+func default(a: int, b: int = 5) -> void:
+	return a * b
+```
+
 ## Variable declaration (vararg)
 
 Vararg functions are to be declared with `...` as a prefix:
 
-```swift
+```gd
 func variable(...args: int) -> void:
   print(args) // Outputs an array
 ```

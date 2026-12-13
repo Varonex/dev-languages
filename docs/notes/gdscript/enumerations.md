@@ -12,6 +12,6 @@ enum MyEnum {
 
 Can also be not named for direct symbol access:
 
-```swift
+```gd
 enum {A, B, C}
 ```

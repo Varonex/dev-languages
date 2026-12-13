@@ -121,22 +121,45 @@ nav:
     - Bash: notes/bash/index.md
     - C: notes/todo.md
     - "C++": notes/todo.md
-    - "C#": notes/todo.md
+    - "C#":
+        - "Variables & Type Checking": notes/csharp/variables-and-type-checking.md
+        - Namespaces: notes/csharp/namespaces.md
+        - Functions: notes/csharp/functions.md
+        - Delegates: notes/csharp/delegates.md
+        - Enumerations: notes/gdscript/enumerations.md
+        - String: notes/csharp/string.md
+        - "Conditional Workflow": notes/csharp/conditional-workflow.md
+        - "While Loops": notes/csharp/while-loops.md
+        - "Do-While Loops": notes/csharp/do-while-loops.md
+        - "For Loops": notes/csharp/for-loops.md
+        - "Switch": notes/csharp/switch.md
+        - "Using Keyword": notes/csharp/using-keyword.md
+        - "With Keyword": notes/csharp/with-keyword.md
+        - Arrays: notes/csharp/arrays.md
+        - Lists: notes/csharp/lists.md
+        - Dictionaries: notes/csharp/dictionaries.md
+        - "Class Definition": notes/csharp/class-definition.md
+        - "Class Extensions": notes/csharp/class-extensions.md
+        - "Struct Definition": notes/csharp/struct-definition.md
+        - Properties: notes/csharp/properties.md
+        - Events: notes/csharp/events.md
+        - "Try, Catch, Finally": notes/csharp/try-catch-finally.md
+        - "Operators Overload": notes/csharp/operator-overloads.md
 
     - GDScript:
         - "Variables & Type Checking": notes/gdscript/variables-and-type-checking.md
         - Functions: notes/gdscript/functions.md
-        - Properties: notes/gdscript/properties.md
         - Enumerations: notes/gdscript/enumerations.md
+        - String: notes/gdscript/string.md
         - "Conditional Workflow": notes/gdscript/conditional-workflow.md
         - "While Loops": notes/gdscript/while-loops.md
         - "For Loops": notes/gdscript/for-loops.md
         - "Match (aka switch)": notes/gdscript/match-aka-switch.md
         - Arrays: notes/gdscript/arrays.md
         - Dictionaries: notes/gdscript/dictionaries.md
-        - "Class definition": notes/gdscript/class-definition.md
+        - "Class Definition": notes/gdscript/class-definition.md
+        - Properties: notes/gdscript/properties.md
         - "Signals and Await": notes/gdscript/signals-and-await.md
-        - String: notes/gdscript/string.md
 
     - Go: notes/todo.md
     - Java: notes/todo.md
