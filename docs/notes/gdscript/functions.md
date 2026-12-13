@@ -54,7 +54,7 @@ func(x): return 3*x
 
 ## Default values
 
-Functions can hold params with default values. As in most languages, it goes from right to left.
+Functions can hold params with default values. As in most languages, it goes from right to left:
 
 ```gd
 func default(a: int, b: int = 5) -> void:

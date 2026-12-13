@@ -135,16 +135,18 @@ nav:
         - "Switch": notes/csharp/switch.md
         - "Using Keyword": notes/csharp/using-keyword.md
         - "With Keyword": notes/csharp/with-keyword.md
+        - "Unsafe Keyword": notes/csharp/unsafe-keyword.md
         - Arrays: notes/csharp/arrays.md
         - Lists: notes/csharp/lists.md
         - Dictionaries: notes/csharp/dictionaries.md
         - "Class Definition": notes/csharp/class-definition.md
-        - "Class Extensions": notes/csharp/class-extensions.md
         - "Struct Definition": notes/csharp/struct-definition.md
         - Properties: notes/csharp/properties.md
-        - Events: notes/csharp/events.md
+        - Events: notes/csharp/events.md+
+        - Generics: notes/csharp/generics.md
         - "Try, Catch, Finally": notes/csharp/try-catch-finally.md
         - "Operators Overload": notes/csharp/operator-overloads.md
+        - "Class Extensions": notes/csharp/class-extensions.md
 
     - GDScript:
         - "Variables & Type Checking": notes/gdscript/variables-and-type-checking.md
@@ -167,5 +169,5 @@ nav:
     - PHP: notes/todo.md
     - Python: notes/todo.md
     - Rust: notes/todo.md
-    - Typescript: notes/todo.md
     - SQL: notes/todo.md
+    - Typescript: notes/todo.md
